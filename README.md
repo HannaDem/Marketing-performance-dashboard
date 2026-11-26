@@ -4,6 +4,8 @@
 
 This is a learning project based on a marketing analytics task. The interactive dashboard analyzes Facebook and Google campaigns, helping compare advertising spend, leads, and campaign performance across channels.
 
+![Marketing Performance Dashboard](dashboard.png)
+
 ## Project Goal
 
 The goal of this project is to compare Facebook and Google campaign results and explore the relationship between spend and leads.
